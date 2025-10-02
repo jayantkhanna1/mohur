@@ -1,0 +1,244 @@
+{
+    "questions": [
+        {
+            "id": 1,
+            "question": "How can I improve team productivity?",
+            "answer": "Use daily stand-ups, set clear OKRs, and encourage time-blocking. Also consider implementing async communication tools, regular retrospectives, and focus on removing blockers quickly.",
+            "keywords": ["productivity", "team", "improve", "efficiency", "performance"]
+        },
+        {
+            "id": 2,
+            "question": "Tips for remote work?",
+            "answer": "Maintain a fixed schedule, use video check-ins, and set clear boundaries. Create a dedicated workspace, take regular breaks, overcommunicate with your team, and use collaboration tools effectively.",
+            "keywords": ["remote", "work", "tips", "wfh", "home", "telecommute"]
+        },
+        {
+            "id": 3,
+            "question": "How to prioritize tasks?",
+            "answer": "Use the Eisenhower Matrix: urgent-important, not urgent-important, etc. Focus on high-impact tasks first, break large tasks into smaller ones, and regularly review your priorities based on changing business needs.",
+            "keywords": ["prioritize", "tasks", "priority", "organize", "eisenhower", "manage"]
+        },
+        {
+            "id": 4,
+            "question": "How to manage startup funding?",
+            "answer": "Track runway, maintain investor relations, and plan funding rounds early. Keep detailed financial records, understand your burn rate, have a clear pitch deck ready, and build relationships with investors before you need them.",
+            "keywords": ["funding", "startup", "investment", "investor", "capital", "money", "runway"]
+        },
+        {
+            "id": 5,
+            "question": "What is the best way to conduct meetings?",
+            "answer": "Always have a clear agenda, start and end on time, and ensure only necessary people attend. Take notes, assign action items with owners and deadlines, and follow up with a summary after the meeting.",
+            "keywords": ["meeting", "conduct", "organize", "agenda", "effective"]
+        },
+        {
+            "id": 6,
+            "question": "How to handle work-life balance?",
+            "answer": "Set clear work hours and stick to them, learn to say no to non-essential commitments, and make time for hobbies and relationships. Turn off work notifications after hours and prioritize self-care and mental health.",
+            "keywords": ["work-life", "balance", "wellness", "stress", "burnout", "health"]
+        },
+        {
+            "id": 7,
+            "question": "Best practices for code reviews?",
+            "answer": "Be constructive and respectful, focus on the code not the person, and provide specific suggestions. Review promptly, check for bugs and security issues, ensure code follows style guides, and ask questions when something is unclear.",
+            "keywords": ["code", "review", "programming", "development", "pr", "pull request"]
+        },
+        {
+            "id": 8,
+            "question": "How to build a strong company culture?",
+            "answer": "Lead by example, clearly communicate values and mission, and recognize and reward good work. Foster open communication, promote diversity and inclusion, invest in employee development, and create opportunities for team bonding.",
+            "keywords": ["culture", "company", "values", "team", "workplace", "environment"]
+        },
+        {
+            "id": 9,
+            "question": "What are effective ways to learn new skills?",
+            "answer": "Practice consistently, break learning into small chunks, and apply what you learn immediately. Use multiple resources (videos, books, courses), teach others what you learn, and seek feedback from experts.",
+            "keywords": ["learn", "skill", "training", "development", "education", "growth"]
+        },
+        {
+            "id": 10,
+            "question": "How to give constructive feedback?",
+            "answer": "Be specific and timely, focus on behavior not personality, and use the SBI model (Situation-Behavior-Impact). Balance positive and negative feedback, make it actionable, and follow up to support improvement.",
+            "keywords": ["feedback", "constructive", "criticism", "performance", "review", "communicate"]
+        },
+        {
+            "id": 11,
+            "question": "How to manage conflict in a team?",
+            "answer": "Address conflicts early, listen actively to both sides, and focus on facts not emotions. Encourage compromise, mediate fairly, and establish clear ground rules for respectful communication.",
+            "keywords": ["conflict", "team", "resolve", "mediation", "disagreement", "communication"]
+        },
+        {
+            "id": 12,
+            "question": "What makes a good leader?",
+            "answer": "A good leader is empathetic, communicates clearly, makes decisions with confidence, and leads by example. They empower their team, provide regular feedback, and adapt quickly to challenges.",
+            "keywords": ["leader", "leadership", "management", "skills", "qualities"]
+        },
+        {
+            "id": 13,
+            "question": "How to increase customer satisfaction?",
+            "answer": "Listen to customer feedback, provide timely support, and personalize interactions. Consistently deliver value, resolve issues quickly, and show appreciation through loyalty programs or rewards.",
+            "keywords": ["customer", "satisfaction", "service", "support", "loyalty", "experience"]
+        },
+        {
+            "id": 14,
+            "question": "Tips for effective networking?",
+            "answer": "Be genuine, ask open-ended questions, and focus on building long-term relationships. Follow up after meetings, provide value first, and maintain regular contact with your network.",
+            "keywords": ["networking", "connections", "career", "relationships", "professional"]
+        },
+        {
+            "id": 15,
+            "question": "How to handle failure at work?",
+            "answer": "Acknowledge mistakes, analyze what went wrong, and extract lessons learned. Communicate openly, take accountability, and use failure as a stepping stone to improve future performance.",
+            "keywords": ["failure", "work", "resilience", "learn", "improve", "growth"]
+        },
+        {
+            "id": 16,
+            "question": "Best practices for time management?",
+            "answer": "Plan your day with a task list, use tools like calendars and reminders, and avoid multitasking. Break tasks into smaller steps, delegate when possible, and review your progress daily.",
+            "keywords": ["time", "management", "productivity", "planning", "schedule"]
+        },
+        {
+            "id": 17,
+            "question": "How to stay motivated in long projects?",
+            "answer": "Break the project into milestones, celebrate small wins, and keep the end goal visible. Stay connected with your team, track progress visually, and maintain a balance between work and rest.",
+            "keywords": ["motivation", "project", "long-term", "focus", "goals"]
+        },
+        {
+            "id": 18,
+            "question": "How to manage stress at work?",
+            "answer": "Practice mindfulness, take short breaks, and prioritize tasks realistically. Exercise regularly, avoid overcommitment, and seek support from peers or mentors when needed.",
+            "keywords": ["stress", "work", "well-being", "mental health", "calm", "relief"]
+        },
+        {
+            "id": 19,
+            "question": "How to make onboarding effective?",
+            "answer": "Provide structured training, assign a buddy or mentor, and set clear expectations. Use checklists, introduce them to company culture, and gather feedback to improve the onboarding process.",
+            "keywords": ["onboarding", "employee", "training", "culture", "process"]
+        },
+        {
+            "id": 20,
+            "question": "How to encourage innovation in teams?",
+            "answer": "Create a safe space for ideas, reward creative solutions, and encourage cross-functional collaboration. Allow time for brainstorming, provide resources for experimentation, and celebrate innovative wins.",
+            "keywords": ["innovation", "team", "ideas", "creativity", "collaboration"]
+        },
+        {
+            "id": 21,
+            "question": "How to build strong communication in teams?",
+            "answer": "Encourage openness, use clear language, and actively listen. Use the right communication tools, document decisions, and create feedback loops to avoid misunderstandings.",
+            "keywords": ["communication", "team", "clarity", "listening", "feedback"]
+        },
+        {
+            "id": 22,
+            "question": "What are effective ways to boost employee engagement?",
+            "answer": "Recognize achievements, provide growth opportunities, and involve employees in decision-making. Encourage collaboration, conduct regular surveys, and maintain transparency.",
+            "keywords": ["engagement", "employee", "motivation", "involvement", "recognition"]
+        },
+        {
+            "id": 23,
+            "question": "How to improve decision-making at work?",
+            "answer": "Gather relevant data, consider multiple perspectives, and weigh pros and cons. Involve stakeholders, avoid analysis paralysis, and make timely, informed decisions.",
+            "keywords": ["decision", "making", "choices", "analysis", "work"]
+        },
+        {
+            "id": 24,
+            "question": "How to manage distributed teams?",
+            "answer": "Set overlapping working hours, use asynchronous tools, and respect time zones. Build trust through regular check-ins, align on goals, and use clear documentation.",
+            "keywords": ["distributed", "remote", "team", "collaboration", "global"]
+        },
+        {
+            "id": 25,
+            "question": "Tips for handling difficult clients?",
+            "answer": "Stay calm, listen carefully, and empathize with their concerns. Set clear boundaries, provide transparent updates, and focus on solutions rather than problems.",
+            "keywords": ["clients", "difficult", "management", "service", "communication"]
+        },
+        {
+            "id": 26,
+            "question": "How to encourage knowledge sharing?",
+            "answer": "Create wikis or knowledge bases, hold regular learning sessions, and reward contributions. Encourage mentorship, peer learning, and cross-team projects.",
+            "keywords": ["knowledge", "sharing", "learning", "mentorship", "collaboration"]
+        },
+        {
+            "id": 27,
+            "question": "How to manage scope creep in projects?",
+            "answer": "Clearly define requirements, get sign-offs, and track changes through a formal process. Communicate trade-offs, involve stakeholders in approvals, and regularly review scope.",
+            "keywords": ["scope", "project", "management", "requirements", "control"]
+        },
+        {
+            "id": 28,
+            "question": "How to build resilience at work?",
+            "answer": "Develop problem-solving skills, focus on what you can control, and practice self-care. Build supportive relationships, learn from setbacks, and maintain perspective.",
+            "keywords": ["resilience", "work", "mindset", "stress", "bounce back"]
+        },
+        {
+            "id": 29,
+            "question": "Best ways to manage a hybrid team?",
+            "answer": "Define clear expectations, ensure equal access to information, and use hybrid-friendly tools. Rotate in-office days, encourage inclusivity, and balance flexibility with accountability.",
+            "keywords": ["hybrid", "team", "remote", "in-office", "collaboration"]
+        },
+        {
+            "id": 30,
+            "question": "How to manage high-performing employees?",
+            "answer": "Provide autonomy, offer challenging projects, and recognize their contributions. Support career growth, give constructive feedback, and involve them in mentoring others.",
+            "keywords": ["high-performing", "employees", "talent", "growth", "leadership"]
+        },
+        {
+            "id": 31,
+            "question": "How to foster creativity in the workplace?",
+            "answer": "Encourage brainstorming sessions, support experimentation, and reduce fear of failure. Provide flexible workspaces, allow autonomy, and recognize innovative contributions.",
+            "keywords": ["creativity", "workplace", "ideas", "innovation", "brainstorm"]
+        },
+        {
+            "id": 32,
+            "question": "How to improve team accountability?",
+            "answer": "Set clear goals, assign ownership, and use tracking tools. Encourage peer accountability, celebrate results, and address missed deadlines constructively.",
+            "keywords": ["accountability", "team", "responsibility", "ownership", "tracking"]
+        },
+        {
+            "id": 33,
+            "question": "How to prepare for public speaking?",
+            "answer": "Practice your speech multiple times, know your audience, and structure content clearly. Use storytelling, manage body language, and handle nerves with deep breathing.",
+            "keywords": ["public speaking", "presentation", "communication", "confidence"]
+        },
+        {
+            "id": 34,
+            "question": "How to create effective OKRs?",
+            "answer": "Set ambitious but achievable objectives, define measurable key results, and align them with company goals. Review progress regularly and adjust when necessary.",
+            "keywords": ["OKRs", "goals", "performance", "objectives", "results"]
+        },
+        {
+            "id": 35,
+            "question": "Tips for handling workplace politics?",
+            "answer": "Stay professional, build strong relationships, and focus on facts not gossip. Maintain transparency, avoid favoritism, and document key interactions.",
+            "keywords": ["politics", "workplace", "relationships", "professionalism"]
+        },
+        {
+            "id": 36,
+            "question": "How to prepare for a job interview?",
+            "answer": "Research the company, practice common questions, and prepare examples of achievements. Dress appropriately, show confidence, and follow up with a thank-you note.",
+            "keywords": ["interview", "job", "career", "preparation", "questions"]
+        },
+        {
+            "id": 37,
+            "question": "How to deal with micromanagement?",
+            "answer": "Build trust by delivering consistently, communicate proactively, and clarify expectations. Politely suggest alternative workflows and demonstrate accountability.",
+            "keywords": ["micromanagement", "manager", "trust", "workstyle"]
+        },
+        {
+            "id": 38,
+            "question": "How to manage multiple projects at once?",
+            "answer": "Prioritize tasks, use project management tools, and delegate effectively. Schedule focused time blocks, avoid multitasking, and communicate progress clearly.",
+            "keywords": ["projects", "management", "multitasking", "prioritization"]
+        },
+        {
+            "id": 39,
+            "question": "How to improve negotiation skills?",
+            "answer": "Understand both sides’ needs, prepare alternatives, and aim for win-win outcomes. Stay calm, use active listening, and practice persuasion techniques.",
+            "keywords": ["negotiation", "skills", "communication", "deal", "persuasion"]
+        },
+        {
+            "id": 40,
+            "question": "How to maintain focus at work?",
+            "answer": "Eliminate distractions, use techniques like Pomodoro, and set daily priorities. Take short breaks, minimize multitasking, and work in an organized environment.",
+            "keywords": ["focus", "productivity", "attention", "concentration", "work"]
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "question": "Give me some remote work tips",
+    "answer": "Maintain a fixed schedule, use video check-ins, and set clear boundaries. Create a dedicated workspace, take regular breaks, overcommunicate with your team, and use collaboration tools effectively.",
+    "confidence": 0.56,
+    "source": "knowledge_base",
+    "matched_question": "Tips for remote work?",
+    "timestamp": "2025-10-02T19:21:36.908657"
+  },
+  {
+    "question": "How to maintain focus at work?",
+    "answer": "Eliminate distractions, use techniques like Pomodoro, and set daily priorities. Take short breaks, minimize multitasking, and work in an organized environment.",
+    "confidence": 0.76,
+    "source": "knowledge_base",
+    "matched_question": "How to maintain focus at work?",
+    "timestamp": "2025-10-02T19:23:58.670657"
+  }
+]
